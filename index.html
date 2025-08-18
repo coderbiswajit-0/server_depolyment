@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Facebook Login or Singup</title>
+<style>
+.container{
+	display:flex;
+	background-color:#f0f2f5;
+	align-items:center;
+	height:70vh;
+	width:100vw;}
+.left, .right{
+	flex:1;
+	box-sizing:border-box;
+	padding:20px;}
+h1{
+	color:blue;
+	font-size:200%;
+}
+#one {
+	color:black;
+	font-size:150%;
+}
+.btn1 {
+	color:white;
+	background-color:blue;
+	width:80%;
+	display:block;
+	margin:10px 0;}
+#btn2{
+	background-color:green;
+	color:white;
+	border-radius:5px;
+	width:50%;
+	display:block;
+	margin:10px 0;}
+.right input{
+	display:block;
+	margin-bottom:10px;}
+.fclass{
+	display:block;
+	height:30vh;
+	font-size:8px;
+	box-sizing:border-box;
+	background-color:white;
+	padding:20px;}
+.loginbox{
+	background-color:white;
+	padding:20px 30px;
+	border-radius:8px;
+	justify-content:center;
+}
+input{
+	border-radius:5px;
+	width:80%;
+	margin:5%;
+	height:20%;}
+#ptwo{
+	text-align:center;
+	color:blue;
+}
+</style>
+	</head>
+	<body>
+		<div class="container">
+			<div class="left">
+				<h1>facebook</h1>
+				<p id="one">Facebook helps you connect and share with the people in your life.</p>
+			</div>
+			<div class="right">
+				<div class="loginbox">
+				<form>
+					<input placeholder="Email address or phone number">
+					<input placeholder="Password">
+					<button class="btn1"  type="submit">Log in</button>
+				</form>
+				<p id="ptwo">Forgotten password?</p>
+				<hr>
+				<button id="btn2" type="submit">Create new account</button>
+				</div>
+				<p><b>Create a page</b> for a celebrity, brand or business.<p>
+			</div>
+			<!--
+
+	<div class="fclass">
+	<p>
+	English(UK)   
+	</p>
+	<hr>
+	<p>
+	Sing Up   Log in   Messenger   Facebook lite   Video   Meta Pay   Meta Store   Meta Quest   Ray-Ban Meta   Meta AI   Instagram   Threads   Voting Informarion Centre   Privacy Policy   Privacy Centre   About   Create ad    Create Page   Developers   Careers   Cookies   AdChoices   Terms   Help   Contact uploding and non users 
+	</p>
+	<p>
+	Meta &copy; 2025
+	</p>
+	</div> -->
+<script>
+        const button=document.querySelector(".btn1");
+	button.addEventListener("click", ()=> {
+		alert("button clicked!");
+	}
+		);
+</script>
+	</body>
+</html>
+
