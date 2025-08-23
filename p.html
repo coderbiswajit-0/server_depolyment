@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio - Content Creator</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-900 font-sans">
+
+  <!-- Navbar -->
+  <header class="bg-white shadow-md fixed w-full top-0 z-50">
+    <nav class="container mx-auto flex justify-between items-center py-4 px-6">
+      <h1 class="text-2xl font-bold text-blue-600">MyPortfolio</h1>
+      <ul class="hidden md:flex space-x-8">
+        <li><a href="#about" class="hover:text-blue-600">About</a></li>
+        <li><a href="#projects" class="hover:text-blue-600">Projects</a></li>
+        <li><a href="#contact" class="hover:text-blue-600">Contact</a></li>
+      </ul>
+      <button class="md:hidden text-2xl" id="menuBtn">☰</button>
+    </nav>
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden bg-white border-t md:hidden">
+      <ul class="flex flex-col space-y-4 p-4">
+        <li><a href="#about" class="hover:text-blue-600">About</a></li>
+        <li><a href="#projects" class="hover:text-blue-600">Projects</a></li>
+        <li><a href="#contact" class="hover:text-blue-600">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="container mx-auto flex flex-col-reverse md:flex-row items-center justify-between pt-32 pb-20 px-6">
+    <div class="max-w-xl">
+      <h2 class="text-4xl md:text-5xl font-bold mb-4">Hi, I'm <span class="text-blue-600">[Your Name]</span></h2>
+      <p class="text-lg text-gray-700 mb-6">I’m a passionate content creator, sharing stories, ideas, and projects that inspire people worldwide. I create engaging digital content across multiple platforms.</p>
+      <a href="#projects" class="bg-blue-600 text-white px-6 py-3 rounded-lg shadow hover:bg-blue-700">See My Work</a>
+    </div>
+    <img src="https://via.placeholder.com/400" alt="Profile Image" class="rounded-full shadow-lg w-60 h-60 mb-6 md:mb-0">
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="bg-white py-16 px-6">
+    <div class="container mx-auto text-center max-w-3xl">
+      <h3 class="text-3xl font-bold mb-6">About Me</h3>
+      <p class="text-gray-700 leading-relaxed">I’m a content creator who loves making videos, writing blogs, and designing engaging visuals. With creativity and consistency, I aim to inspire and connect with people around the globe.</p>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="bg-gray-100 py-16 px-6">
+    <div class="container mx-auto text-center">
+      <h3 class="text-3xl font-bold mb-10">My Projects</h3>
+      <div class="grid md:grid-cols-3 gap-8">
+        
+        <!-- Project 1 -->
+        <div class="bg-white shadow-md rounded-xl p-4 hover:shadow-xl transition">
+          <img src="https://via.placeholder.com/400x200" alt="Project 1" class="rounded-lg mb-4">
+          <h4 class="text-xl font-semibold mb-2">Sample Project 1</h4>
+          <p class="text-gray-600 mb-4">A creative YouTube video series where I explore productivity hacks and storytelling techniques.</p>
+          <a href="#" class="text-blue-600 hover:underline">View Project →</a>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="bg-white shadow-md rounded-xl p-4 hover:shadow-xl transition">
+          <img src="https://via.placeholder.com/400x200" alt="Project 2" class="rounded-lg mb-4">
+          <h4 class="text-xl font-semibold mb-2">Sample Project 2</h4>
+          <p class="text-gray-600 mb-4">An Instagram campaign showcasing behind-the-scenes content creation and collaboration tips.</p>
+          <a href="#" class="text-blue-600 hover:underline">View Project →</a>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="bg-white shadow-md rounded-xl p-4 hover:shadow-xl transition">
+          <img src="https://via.placeholder.com/400x200" alt="Project 3" class="rounded-lg mb-4">
+          <h4 class="text-xl font-semibold mb-2">Sample Project 3</h4>
+          <p class="text-gray-600 mb-4">A personal blog series where I share my journey as a digital creator and lessons learned.</p>
+          <a href="#" class="text-blue-600 hover:underline">View Project →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="bg-white py-16 px-6">
+    <div class="container mx-auto text-center max-w-2xl">
+      <h3 class="text-3xl font-bold mb-6">Get in Touch</h3>
+      <p class="text-gray-700 mb-8">Have a project or want to collaborate? Feel free to reach out!</p>
+      <form class="grid gap-4">
+        <input type="text" placeholder="Your Name" class="border p-3 rounded-lg w-full">
+        <input type="email" placeholder="Your Email" class="border p-3 rounded-lg w-full">
+        <textarea rows="4" placeholder="Your Message" class="border p-3 rounded-lg w-full"></textarea>
+        <button type="submit" class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-400 py-6 text-center">
+    <p>© 2025 [Your Name]. All Rights Reserved.</p>
+  </footer>
+
+  <!-- JS for Mobile Menu -->
+  <script>
+    const menuBtn = document.getElementById("menuBtn");
+    const mobileMenu = document.getElementById("mobileMenu");
+    menuBtn.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
+    });
+  </script>
+
+</body>
+</html>
+
